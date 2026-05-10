@@ -1,0 +1,26 @@
+public class FactorialCalculator {
+
+    // Method to calculate factorial
+    public static Integer calculateFactorial(Integer num) {
+        
+        // Base condition
+        if (num == 0 || num == 1) {
+            return 1;
+        }
+        
+        Integer result = 1;
+        
+        // Loop to calculate factorial
+        for (Integer i = 2; i <= num; i++) {
+            result = result * i;
+        }
+        
+        return result;
+    }
+}
+
+
+Integer num = 5;
+Integer fact = FactorialCalculator.calculateFactorial(num);
+
+System.debug('Factorial of ' + num + ' is: ' + fact);
